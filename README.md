@@ -30,7 +30,7 @@ cp planning-task.prompt.md .github/copilot-prompts/
 ## Usage
 
 1. Open GitHub Copilot Chat in VS Code
-2. Click the prompt picker (book icon) and select "Planning Task Workflow"
+2. Type hashtag and add "planning-task.prompt.md" to context
 3. Describe your complex task
 4. Review the generated plan
 5. Approve or request changes
